@@ -1,6 +1,6 @@
 # Manta School
 
-A calm, endless school of manta rays gliding through open blue water. Now with a jellyfish scene too. A free live wallpaper for [Lively Wallpaper](https://www.rocksdanister.com/lively/) on Windows, with apps for Android, Mac and Windows.
+A calm, endless school of manta rays gliding through open blue water. Now with a jellyfish scene too. A free live wallpaper for [Lively Wallpaper](https://www.rocksdanister.com/lively/) on Windows, with apps for Android, Mac, Windows and Meta Quest 3.
 
 ![Manta School, default view](images/default_view.jpg)
 
@@ -12,11 +12,12 @@ https://github.com/user-attachments/assets/cba7bce3-e832-45b7-a3cb-e5a182eabee2
 
 | For | File |
 |---|---|
-| Windows, as a live wallpaper in Lively | MantaSchool_v2.0_Lively.zip |
-| Windows, as an app in a window or full screen | MantaSchool_v2.0_Windows_Setup.exe |
-| Android 8 or later, app and live wallpaper | MantaSchool_v2.0_Android.apk |
-| Mac with Apple silicon, app and desktop wallpaper | MantaSchool_v2.0_Mac_arm64.dmg |
-| Mac with Intel, app and desktop wallpaper | MantaSchool_v2.0_Mac_x64.dmg |
+| Windows, as a live wallpaper in Lively | MantaSchool_v2.1_Lively.zip |
+| Windows, as an app in a window or full screen | MantaSchool_v2.1_Windows_Setup.exe |
+| Android 8 or later, app and live wallpaper | MantaSchool_v2.1_Android.apk |
+| Mac with Apple silicon, app and desktop wallpaper | MantaSchool_v2.1_Mac_arm64.dmg |
+| Mac with Intel, app and desktop wallpaper | MantaSchool_v2.1_Mac_x64.dmg |
+| Meta Quest 3, virtual and mixed reality | MantaSchool_v2.1_Quest.apk |
 
 The Mac and Windows apps are not signed with a paid developer certificate, so your system may warn you the first time you open them.
 
@@ -28,6 +29,22 @@ The Mac and Windows apps are not signed with a paid developer certificate, so yo
 4. For the mouse controls, switch on mouse input forwarding in Lively's settings.
 
 On a Mac, open the app and choose **View, Use as Desktop Wallpaper**.
+
+## On Meta Quest 3
+
+* **Open ocean:** swim among about 150 life size mantas, in 3D all around you
+* **Your room:** the mantas or jellyfish come to you in your own room, without any water
+
+The app is not in the Meta store. Turn on developer mode for your headset, then install MantaSchool_v2.1_Quest.apk with SideQuest or adb. It opens in the headset's own browser and works without internet. Pull the trigger to scatter the animals, hold it to open the menu.
+
+## New in 2.1
+
+* New look for the apps, with a calmer settings screen
+* Virtual and mixed reality on Meta Quest 3
+* Daylight now enters from one side, with deeper water, softer sunbeams and richer golden mantas
+* Changing the camera no longer makes the school vanish and grow back
+* Pinch to zoom on touch screens
+* Starts on more graphics hardware and recovers better after a driver reset
 
 ## New in 2.0
 
