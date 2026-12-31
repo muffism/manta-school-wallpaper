@@ -1,6 +1,6 @@
 # Manta School
 
-A calm, endless school of manta rays gliding through open blue water. A free live wallpaper for [Lively Wallpaper](https://www.rocksdanister.com/lively/) on Windows.
+A calm, endless school of manta rays gliding through open blue water. Now with a jellyfish scene too. A free live wallpaper for [Lively Wallpaper](https://www.rocksdanister.com/lively/) on Windows, with apps for Android, Mac and Windows.
 
 ![Manta School, default view](images/default_view.jpg)
 
@@ -8,14 +8,34 @@ https://github.com/user-attachments/assets/cba7bce3-e832-45b7-a3cb-e5a182eabee2
 
 ## Download
 
-**[Download the latest version](https://github.com/Muffism/manta-school-wallpaper/releases/latest)** (file: MantaSchool_v1.6_Lively.zip)
+**[Download the latest version](https://github.com/Muffism/manta-school-wallpaper/releases/latest)**
 
-## Install
+| For | File |
+|---|---|
+| Windows, as a live wallpaper in Lively | MantaSchool_v2.0_Lively.zip |
+| Windows, as an app in a window or full screen | MantaSchool_v2.0_Windows_Setup.exe |
+| Android 8 or later, app and live wallpaper | MantaSchool_v2.0_Android.apk |
+| Mac with Apple silicon, app and desktop wallpaper | MantaSchool_v2.0_Mac_arm64.dmg |
+| Mac with Intel, app and desktop wallpaper | MantaSchool_v2.0_Mac_x64.dmg |
+
+The Mac and Windows apps are not signed with a paid developer certificate, so your system may warn you the first time you open them.
+
+## Install in Lively
 
 1. Install [Lively Wallpaper](https://www.rocksdanister.com/lively/) (free, from the Microsoft Store or its website).
 2. In Lively, click **Add Wallpaper** and choose the downloaded zip, or drag the zip into Lively.
 3. Click the wallpaper to set it, then open **Customise** to change the settings.
 4. For the mouse controls, switch on mouse input forwarding in Lively's settings.
+
+On a Mac, open the app and choose **View, Use as Desktop Wallpaper**.
+
+## New in 2.0
+
+* Jellyfish scene: Pacific sea nettles drifting in open water
+* New Realistic style with natural sea colours
+* Fixed the flicker, including the kind that grew worse after days of running
+* Changing a setting no longer reloads the picture
+* Clearer colours and light, smoother edges, less memory
 
 ## What you get
 
@@ -48,7 +68,7 @@ https://github.com/user-attachments/assets/cba7bce3-e832-45b7-a3cb-e5a182eabee2
 
 * Uses about 150 MB of video memory at 1080p with the default 400 mantas
 * Runs on dedicated and integrated graphics; on a laptop, Windows may pick the power saving Intel GPU. You can set Lively to use your faster GPU in Windows Settings, System, Display, Graphics
-* Low memory mode (in the settings) turns shadows off, runs at 30 fps, renders at 75 percent and caps the school at 250 mantas
+* Low memory mode (in the settings) turns shadows and bloom off, runs at 30 fps, lowers the resolution and caps the scene at 250 mantas or 10 jellyfish
 * Lively pauses the wallpaper when a full screen app is in front
 
 ## Credits
